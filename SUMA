@@ -1,0 +1,8 @@
+
+num1=0
+num2=0
+resultado=0
+num1=int(input("escribe el prier valor: "))
+num2=int(input("escribe7 el sugundo valor: "))
+resultado=num1+num2
+print("el resultado de tu suma es",resultado)
